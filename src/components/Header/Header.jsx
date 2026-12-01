@@ -46,6 +46,10 @@ const Header = () => {
                   <li>Habilidades</li>
                 </NavLink>
 
+                <NavLink smooth to='#experiencias' onClick={closeMenu}>
+                  <li>Experiências</li>
+                </NavLink>
+
                 <NavLink smooth to='#projetos' onClick={closeMenu}>
                   <li>Projetos</li>
                 </NavLink>

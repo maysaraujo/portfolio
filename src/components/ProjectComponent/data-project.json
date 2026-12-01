@@ -4,26 +4,46 @@
     "title": "ESPM",
     "subtitle": "Integração HubSpot",
     "description": "Extensão de sidebar no HubSpot CRM que permite enviar mensagens de WhatsApp via templates diretamente do registro do contato. A solução busca automaticamente os dados do CRM (nome e telefone), carrega a lista de templates disponíveis a partir do backend e realiza o envio via endpoint seguro. O foco do projeto foi reduzir trabalho manual, padronizar comunicação e garantir validações e feedback de status dentro do próprio HubSpot.",
-    "technologies": "NestJS, TypeScript, HubSpot UI Extensions"
+    "type": "Fullstack",
+    "companyLink": "https://www.espm.br/",
+    "technologies": ["NestJS", "TypeScript", "HubSpot UI Extensions"]
   },
   {
     "id": 2,
     "title": "UCB",
     "subtitle": "Site Institucional",
     "description": "Site institucional da Universidade Católica de Brasília, projetado para ser o principal canal de comunicação entre a universidade e a comunidade acadêmica. O desenvolvimento priorizou uma interface moderna, responsividade para dispositivos móveis e uma arquitetura de informação focada em facilitar a jornada do usuário, desde a busca por cursos até o portal do aluno.",
+    "type": "Frontend",
+    "image": "/images/ucb.png",
     "link": "https://ucb.catolica.edu.br/",
-    "icon": "./src/assets/link-external.svg",
-    "iconAlt": "Ícone link externo",
-    "technologies": "HTML, CSS, JavaScript, HubSpot CMS"
+    "technologies": ["HTML", "CSS", "JavaScript", "HubSpot CMS"]
+  },
+  {
+    "id": 5,
+    "title": "Dom Bosco",
+    "subtitle": "Agendamento de Visitas e Testes",
+    "description": "Sistema de agendamento que conduz as famílias pela jornada de admissão do Colégio Dom Bosco. O lead agenda a visita pelo site e cada etapa da jornada é registrada no HubSpot. Ao concluir a visita, a família recebe por e-mail o acesso para agendar o teste e, após o teste, segue para a matrícula. Desenvolvi o front-end e o back-end em PHP, com a integração ao HubSpot controlando a evolução do lead entre as etapas.",
+    "type": "Fullstack",
+    "link": "https://home.dbosco.com.br/index.php/agendamento-visita/",
+    "image": "/images/dombosco.png",
+    "technologies": ["HTML", "CSS", "PHP", "HubSpot"]
   },
   {
     "id": 3,
     "title": "Payroll API",
     "subtitle": "Projeto Pessoal",
     "description": "API desenvolvida em NestJS para cálculo de folha de pagamento com regras reais de INSS, IRRF e FGTS. A solução permite o cadastro dinâmico de faixas progressivas via endpoints da API, possibilitando atualização das regras tributárias sem necessidade de alteração no código. O projeto implementa cálculos progressivos, validações e documentação via Swagger, com foco em modelagem de regras de negócio e organização de domínio.",
+    "type": "Backend",
     "link": "https://github.com/maysaraujo/payroll-api",
-    "icon": "./src/assets/link-external.svg",
-    "iconAlt": "Ícone link externo",
-    "technologies": "NestJS, TypeScript, MongoDB, Mongoose, Swagger"
+    "technologies": ["NestJS", "TypeScript", "MongoDB", "Mongoose", "Swagger"]
+  },
+  {
+    "id": 4,
+    "title": "Empório Agente",
+    "subtitle": "Agente de Atendimento com IA",
+    "description": "Protótipo de agente de atendimento ao cliente para uma loja de instrumentos musicais. O agente responde dúvidas sobre catálogo, preços, pedidos, promoções e políticas da loja, decidindo sozinho quando consultar o banco de dados por meio de function calling. Implementei o loop do agente sem frameworks, com memória de conversa por sessão, separação entre dados (sempre vindos do banco) e políticas (no prompt), e consulta de pedidos apenas por código de rastreio, pensando em privacidade e LGPD.",
+    "type": "IA / Backend",
+    "link": "https://github.com/maysaraujo/emporio-agente",
+    "technologies": ["Python", "Groq", "SQLite", "Function Calling"]
   }
 ]
