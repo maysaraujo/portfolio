@@ -9,9 +9,9 @@ const About = () => {
         <div className={styles.textContainer}>
           <p>
             Sou Desenvolvedora de Software, formada em Análise e Desenvolvimento
-            de Sistemas pela FATEC e pós-graduanda em Engenharia de Software
-            pela PUC Minas. Atuo no desenvolvimento de sistemas, APIs e regras
-            de negócio, com experiência em Node.js, NestJS, integração entre
+            de Sistemas pela FATEC e pós-graduada em Engenharia de Software pela
+            PUC Minas. Atuo no desenvolvimento de sistemas, APIs e regras de
+            negócio, com experiência em Node.js, NestJS, integração entre
             sistemas e automações. Trabalho na construção de soluções
             escaláveis, bem estruturadas e orientadas a boas práticas de
             engenharia de software. Também possuo experiência em Front-end com
